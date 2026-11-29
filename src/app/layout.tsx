@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Colombian Holidays",
     description: "Public Holidays in Colombia",
-    url: "https://iscolombian.holiday",
+    url: "https://mauriciorobayo.github.io/is-colombian-holiday",
     siteName: "Colombian Holidays",
     locale: "en-US",
     type: "website",

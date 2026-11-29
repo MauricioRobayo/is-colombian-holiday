@@ -125,7 +125,7 @@ export function generateMetadata({
       siteName: "Colombian Holidays",
       locale: "en-US",
       type: "website",
-      url: `https://iscolombian.holiday/${params.year}/${params.month}/${params.day}`,
+      url: `https://mauriciorobayo.github.io/is-colombian-holiday/${params.year}/${params.month}/${params.day}`,
       images: [
         {
           url: `${apiBaseUrl}/og?${searchParams}`,

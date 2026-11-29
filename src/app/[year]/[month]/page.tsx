@@ -92,7 +92,7 @@ export function generateMetadata({
     openGraph: {
       title: `Public Holidays in Colombia for ${monthName}, ${params.year}`,
       description: `Complete list of all public Holidays in Colombia for ${monthName}, ${params.year}`,
-      url: `https://iscolombian.holiday/${params.year}/${params.month}`,
+      url: `https://mauriciorobayo.github.io/is-colombian-holiday/${params.year}/${params.month}`,
       siteName: "Colombian Holidays",
       locale: "en-US",
       type: "website",
