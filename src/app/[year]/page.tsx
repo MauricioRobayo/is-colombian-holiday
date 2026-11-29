@@ -2,6 +2,7 @@ import { DownloadCsv } from "@/components/download-csv";
 import { H1 } from "@/components/h1";
 import { Header } from "@/components/header";
 import { HolidaysList } from "@/components/holidays-list/holidays-list";
+import { ColfirmaLink } from "@/components/colfirma-link";
 import { Link } from "@/components/link";
 import { MonthList } from "@/components/month-list";
 import { SubHeader } from "@/components/sub-header";
@@ -50,6 +51,11 @@ export default function Year({ params }: YearProps) {
         <Link href="/" className="mt-8 block">
           Upcoming holidays in Colombia
         </Link>
+        <p className="mt-8 text-sm">
+          Planning contracts or payment terms in Colombia? Check the company
+          first on <ColfirmaLink medium="year-page" className="text-blue-600" />
+          .
+        </p>
       </Wrapper>
     </>
   );

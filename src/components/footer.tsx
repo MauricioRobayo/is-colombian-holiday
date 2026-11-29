@@ -1,3 +1,4 @@
+import { ColfirmaLink } from "./colfirma-link";
 import { EmailObfuscator } from "./email-obfuscator";
 import { Wrapper } from "./wrapper";
 import { YearsList } from "./years-list";
@@ -13,6 +14,10 @@ export function Footer() {
         <p className="mb-4">
           Colombia has 18 holidays (12 Catholic holidays and 6 Civic holidays),
           plus Palm and Easter Sunday.
+        </p>
+        <p className="mb-4">
+          Doing business in Colombia? Verify any company with{" "}
+          <ColfirmaLink medium="footer" />.
         </p>
         <p>Something wrong? Let us know:</p>
         <p>
