@@ -1,5 +1,5 @@
 import { ColfirmaLink } from "./colfirma-link";
-import { EmailObfuscator } from "./email-obfuscator";
+import { Link } from "./link";
 import { Wrapper } from "./wrapper";
 import { YearsList } from "./years-list";
 
@@ -16,12 +16,16 @@ export function Footer() {
           plus Palm and Easter Sunday.
         </p>
         <p className="mb-4">
-          Doing business in Colombia? Verify any company with{" "}
-          <ColfirmaLink medium="footer" />.
+          Doing business in Colombia? Verify any company with <ColfirmaLink />.
         </p>
-        <p>Something wrong? Let us know:</p>
+        <p>Something wrong?</p>
         <p>
-          <EmailObfuscator email="info@iscolombian.holiday"></EmailObfuscator>
+          <Link
+            href="https://github.com/MauricioRobayo/is-colombian-holiday/issues"
+            className="text-white underline"
+          >
+            Open an issue on GitHub
+          </Link>
         </p>
       </Wrapper>
     </footer>

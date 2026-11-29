@@ -53,8 +53,7 @@ export default function Year({ params }: YearProps) {
         </Link>
         <p className="mt-8 text-sm">
           Planning contracts or payment terms in Colombia? Check the company
-          first on <ColfirmaLink medium="year-page" className="text-blue-600" />
-          .
+          first on <ColfirmaLink className="text-blue-600" />.
         </p>
       </Wrapper>
     </>
@@ -76,7 +75,7 @@ export function generateMetadata({
     openGraph: {
       title: `Public Holidays in Colombia ${params.year}`,
       description: `Complete list of all public Holidays in Colombia for year ${params.year}`,
-      url: `https://iscolombian.holiday/${params.year}`,
+      url: `https://mauriciorobayo.github.io/is-colombian-holiday/${params.year}`,
       siteName: "Colombian Holidays",
       locale: "en-US",
       type: "website",
